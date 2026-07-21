@@ -13,3 +13,47 @@ body {
   min-height: 100vh;
   background-color: #f1f5f9;
 }
+
+body.dark-theme {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+body.dark-theme .bg-background {
+  background-color: #0f172a;
+}
+
+body.dark-theme .bg-white,
+body.dark-theme .bg-card {
+  background-color: #111827;
+}
+
+body.dark-theme .bg-surface {
+  background-color: #1f2937;
+}
+
+body.dark-theme .text-slate-900,
+body.dark-theme .text-slate-800 {
+  color: #f8fafc;
+}
+
+body.dark-theme .text-slate-700 {
+  color: #e2e8f0;
+}
+
+body.dark-theme .text-slate-600 {
+  color: #cbd5f5;
+}
+
+body.dark-theme .text-slate-500,
+body.dark-theme .text-muted {
+  color: #94a3b8;
+}
+
+body.dark-theme .border-border {
+  border-color: #334155;
+}
+
+body.dark-theme .hover\:bg-surface:hover {
+  background-color: #1f2937;
+}

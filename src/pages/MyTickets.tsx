@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Card from '../components/Card'
 import Badge from '../components/Badge'
@@ -14,6 +14,14 @@ const MyTickets = () => {
   const profile = user ? getUserByEmail(user.email) : null
   const navigate = useNavigate()
   const categories = getCategories()
+
+  useEffect(() => {
+    if (role === 'customer') {
+      document.body.classList.add('dark-theme')
+      return () => document.body.classList.remove('dark-theme')
+    }
+    document.body.classList.remove('dark-theme')
+  }, [role])
 
   if (role !== 'customer' || !profile) {
     return (
